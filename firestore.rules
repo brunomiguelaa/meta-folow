@@ -1,0 +1,19 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Documento único centralizado para manter o consumo do Plano Spark em Custo Zero
+    match /dashboard/dados_atuais {
+      // Qualquer Smart TV da escola pode ler os dados em tempo real sem precisar de login
+      allow read: if true;
+      
+      // Apenas administradores autenticados via Firebase Auth podem publicar alterações
+      allow write: if request.auth != null;
+    }
+
+    // Bloqueia qualquer leitura ou escrita fora do documento central
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+
