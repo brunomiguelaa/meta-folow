@@ -8,22 +8,20 @@ O **MetaFolow** é uma plataforma web de gestão à vista personalizável para a
 
 ## Capturas de Tela
 
-> Insira abaixo os prints da aplicação em execução:
-
 ### 1. Modo Smart TV — Visão Geral Consolidada (Tela 1)
-![MetaFolow - Visão Geral Modo TV](./docs/screenshots/tela-1-visao-geral.png)
+![MetaFolow - Visão Geral Modo TV](./docs/screenshots/tela-1-visao-geral.jpg)
 
 ### 2. Modo Smart TV — Andamento por Categoria e Metas à Parte (Tela 2)
-![MetaFolow - Por Categoria Modo TV](./docs/screenshots/tela-2-por-categoria.png)
+![MetaFolow - Por Categoria Modo TV](./docs/screenshots/tela-2-por-categoria.jpg)
 
 ### 3. Acesso Administrativo & Modo Demo em 1 Clique
-![MetaFolow - Modal Login e Modo Demo](./docs/screenshots/modal-login-demo.png)
+![MetaFolow - Modal Login e Modo Demo](./docs/screenshots/modal-login-demo.jpg)
 
 ### 4. Painel Administrativo — Prévia Automática, Títulos e Modelos Prontos
-![MetaFolow - Painel Admin Configurações](./docs/screenshots/painel-admin-config.png)
+![MetaFolow - Painel Admin Configurações](./docs/screenshots/painel-admin-config.jpg)
 
 ### 5. Painel Administrativo — Construtor Dinâmico de Categorias (Soma no Geral vs. À Parte)
-![MetaFolow - Painel Admin Categorias](./docs/screenshots/painel-admin-categorias.png)
+![MetaFolow - Painel Admin Categorias](./docs/screenshots/painel-admin-categorias.jpg)
 
 ---
 
